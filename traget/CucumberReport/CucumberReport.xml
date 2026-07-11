@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="Cucumber" time="2.143" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-07-11T14:28:04.810947Z">
-<testcase classname="User Login" name="Login with valid credentials - #1.1" time="0.029">
+<testsuite name="Cucumber" time="4.59" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-07-11T14:56:58.339709100Z">
+<testcase classname="User Login" name="Login with valid credentials - #1.1" time="0.796">
 <system-out><![CDATA[
 Given User navigates to Login page..........................................passed
 When User enters valid email address "akash@gmail.com"......................passed
@@ -9,7 +9,7 @@ And User clicks on Login button.............................................pass
 Then User should login successfully.........................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Login" name="Login with valid credentials - #1.2" time="0.032">
+<testcase classname="User Login" name="Login with valid credentials - #1.2" time="0.171">
 <system-out><![CDATA[
 Given User navigates to Login page..........................................passed
 When User enters valid email address "akash@gmail.com"......................passed
@@ -18,7 +18,7 @@ And User clicks on Login button.............................................pass
 Then User should login successfully.........................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Login" name="Login with invalid credentials" time="0.064">
+<testcase classname="User Login" name="Login with invalid credentials" time="0.034">
 <system-out><![CDATA[
 Given User navigates to Login page..........................................passed
 When User enters invalid email address "wrong@gmail.com"....................passed
@@ -27,7 +27,7 @@ And User clicks on Login button.............................................pass
 Then User login should get a proper warning message.........................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Login" name="Login with valid email address and invalid password" time="0.021">
+<testcase classname="User Login" name="Login with valid email address and invalid password" time="0.072">
 <system-out><![CDATA[
 Given User navigates to Login page..........................................passed
 When User enters valid email address "akash@gmail.com"......................passed
@@ -36,7 +36,7 @@ And User clicks on Login button.............................................pass
 Then User should get a proper warning message...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Login" name="Login with invalid email address and valid password" time="0.174">
+<testcase classname="User Login" name="Login with invalid email address and valid password" time="0.085">
 <system-out><![CDATA[
 Given User navigates to Login page..........................................passed
 When User enters invalid email address "wrong@gmail.com"....................passed
@@ -45,7 +45,7 @@ And User clicks on Login button.............................................pass
 Then User should get a proper warning message...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Login" name="Login without providing any credentials" time="0.032">
+<testcase classname="User Login" name="Login without providing any credentials" time="0.01">
 <system-out><![CDATA[
 Given User navigates to Login page..........................................passed
 When User does not enter any credentials....................................passed
@@ -53,7 +53,7 @@ And User clicks on Login button.............................................pass
 Then User should get a proper warning message...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Register with mandatory fields" time="0.254">
+<testcase classname="User Registration" name="Register with mandatory fields" time="0.217">
 <system-out><![CDATA[
 Given User navigates to Register Account page...............................passed
 Given User navigates to Login page..........................................passed
@@ -68,7 +68,7 @@ And User clicks on Continue button..........................................pass
 Then Account should get successfully created................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Register with mandatory fields and newsletter" time="0.152">
+<testcase classname="User Registration" name="Register with mandatory fields and newsletter" time="0.425">
 <system-out><![CDATA[
 Given User navigates to Register Account page...............................passed
 Given User navigates to Login page..........................................passed
@@ -84,7 +84,7 @@ And User clicks on Continue button..........................................pass
 Then Account should get successfully created................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Register without providing any fields" time="0.084">
+<testcase classname="User Registration" name="Register without providing any fields" time="0.159">
 <system-out><![CDATA[
 Given User navigates to Register Account page...............................passed
 Given User navigates to Register Account page...............................passed
@@ -93,7 +93,7 @@ And User clicks on Continue button..........................................pass
 Then Warning messages should be displayed for the mandatory fields..........passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Register with duplicate email address" time="0.191">
+<testcase classname="User Registration" name="Register with duplicate email address" time="0.674">
 <system-out><![CDATA[
 Given User navigates to Register Account page...............................passed
 Given User navigates to Register Account page...............................passed
@@ -109,7 +109,7 @@ And User clicks on Continue button..........................................pass
 Then Warning message informing the User about duplicate email should be displayed.passed
 ]]></system-out>
 </testcase>
-<testcase classname="Search functionality" name="Search for a valid product" time="0.055">
+<testcase classname="Search functionality" name="Search for a valid product" time="0.216">
 <system-out><![CDATA[
 Given User opens the Application............................................passed
 Given User opens the Application............................................passed
@@ -118,7 +118,7 @@ And User clicks on Search button............................................pass
 Then Valid Product should get displayed in search results...................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Search functionality" name="Search for a non-existing product" time="0.051">
+<testcase classname="Search functionality" name="Search for a non-existing product" time="0.024">
 <system-out><![CDATA[
 Given User opens the Application............................................passed
 Given USer open the Application.............................................passed
@@ -127,7 +127,7 @@ And User click on Search button.............................................pass
 Then Proper text informing the User about no product matching should be displayed.passed
 ]]></system-out>
 </testcase>
-<testcase classname="Search functionality" name="Search without providing product" time="0.018">
+<testcase classname="Search functionality" name="Search without providing product" time="0.077">
 <system-out><![CDATA[
 Given User opens the Application............................................passed
 Given USer open the Application.............................................passed

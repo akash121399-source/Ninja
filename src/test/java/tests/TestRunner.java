@@ -13,7 +13,8 @@ import io.cucumber.junit.CucumberOptions;
 	//	plugin={"html:traget/CucumberReport.html"}
 		plugin={"html:traget/CucumberReport/CucumberReport.html",
 				"json:traget/CucumberReport/CucumberReport.json",
-				"junit:traget/CucumberReport/CucumberReport.xml"
+				"junit:traget/CucumberReport/CucumberReport.xml",
+				"com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"
 		}
 		)
 public class TestRunner {

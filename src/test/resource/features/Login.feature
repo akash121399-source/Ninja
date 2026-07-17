@@ -11,8 +11,7 @@ Then User should login successfully
 
 Examples:
 |email              |password|
-|akash@gmail.com    |12345   |
-|wrong@gmail.com    |1234567 |
+|akashsabar@gmail.com    |12345   |
 
 @login @invalidcredentials @all @smoke @regression 
 Scenario: Login with invalid credentials
